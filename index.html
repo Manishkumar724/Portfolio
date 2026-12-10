@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manish Kumar — Data Analyst, Full-Stack &amp; SOC Portfolio</title>
+  <meta name="description" content="Portfolio of Manish Kumar — B.Tech CSE Undergraduate, Data &amp; Business Analyst, Full-Stack Developer (Python/Django/Flask/React), and Certified SOC Analyst." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Urbanist:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating Dark Pill Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Primary navigation">
+      <div class="nav-group">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Expertise</a>
+        <a href="#experience" class="nav-link">Experience</a>
+      </div>
+
+      <a href="#home" class="nav-brand" aria-label="Manish Kumar Home">
+        <span class="brand-badge">MK</span>
+        <span class="brand-name">MANISH</span>
+      </a>
+
+      <div class="nav-group">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#services" class="mobile-link">Expertise</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-top">
+          <div class="hello-pill-wrap">
+            <span class="hello-pill">Hello!</span>
+            <svg class="burst-top-right" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path d="M6 22L18 10M11 6L12 13M22 17L15 16" stroke="#FD853A" stroke-width="2.4" stroke-linecap="round" />
+            </svg>
+          </div>
+
+          <h1 class="hero-title">
+            I'm <span class="accent">Manish Kumar</span>,<br />
+            Data &amp; Systems Engineer
+            <svg class="burst-bottom-left" width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+              <path d="M8 28C12 22 14 14 12 6M16 32C22 28 28 24 34 24M6 18C12 18 18 16 24 10" stroke="#FD853A" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </h1>
+        </div>
+
+        <div class="hero-stage">
+          <!-- Left Floating Quote -->
+          <aside class="hero-quote">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <p>
+              Turning raw KPIs, logs, and datasets into actionable business insights,
+              resilient full-stack apps, and security-aware systems.
+            </p>
+          </aside>
+
+          <!-- Center Portrait / Visual Arch -->
+          <div class="hero-visual">
+            <div class="hero-semicircle"></div>
+            <div class="hero-avatar-card">
+              <svg class="hero-avatar-svg" viewBox="0 0 320 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated developer and analyst portrait for Manish Kumar">
+                <!-- Subtle tech halo -->
+                <circle cx="160" cy="145" r="112" fill="rgba(255,255,255,0.22)" />
+                <!-- Shoulders / Blazer -->
+                <path d="M58 340C62 262 104 232 160 232C216 232 258 262 262 340H58Z" fill="#171717" />
+                <path d="M126 234L160 296L194 234H126Z" fill="#FFFFFF" />
+                <path d="M148 248L160 292L172 248H148Z" fill="#FD853A" />
+                <!-- Neck -->
+                <rect x="142" y="196" width="36" height="44" rx="16" fill="#E8B490" />
+                <!-- Face -->
+                <rect x="108" y="88" width="104" height="124" rx="50" fill="#F2C29E" />
+                <!-- Hair -->
+                <path d="M104 134C102 88 128 62 162 62C198 62 218 88 216 134C204 108 186 100 160 102C136 104 118 112 104 134Z" fill="#1D2939" />
+                <!-- Glasses -->
+                <rect x="118" y="132" width="36" height="24" rx="8" stroke="#171717" stroke-width="3.5" fill="rgba(255,255,255,0.18)" />
+                <rect x="166" y="132" width="36" height="24" rx="8" stroke="#171717" stroke-width="3.5" fill="rgba(255,255,255,0.18)" />
+                <line x1="154" y1="144" x2="166" y2="144" stroke="#171717" stroke-width="3.5" />
+                <!-- Eyes -->
+                <circle cx="136" cy="144" r="3.5" fill="#171717" />
+                <circle cx="184" cy="144" r="3.5" fill="#171717" />
+                <!-- Smile -->
+                <path d="M144 176C152 184 168 184 176 176" stroke="#171717" stroke-width="3.5" stroke-linecap="round" />
+                <!-- Floating Mini Data & Code Badges -->
+                <g transform="translate(24, 150)">
+                  <rect width="74" height="34" rx="12" fill="#171717" />
+                  <text x="37" y="21" text-anchor="middle" fill="#FD853A" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">SQL • BI</text>
+                </g>
+                <g transform="translate(222, 112)">
+                  <rect width="80" height="34" rx="12" fill="#FFFFFF" stroke="#E4E7EC" />
+                  <text x="40" y="21" text-anchor="middle" fill="#1D2939" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="700">Python</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Overlapping Frosted Dual CTA -->
+            <div class="hero-cta-pill">
+              <a href="#projects" class="btn-pill btn-orange">
+                Portfolio <span aria-hidden="true">↗</span>
+              </a>
+              <a href="#contact" class="btn-pill btn-glass">
+                Hire me
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Floating Stat -->
+          <aside class="hero-stat">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <div class="stat-value">8.85 / 10</div>
+            <div class="stat-label">B.Tech CSE CGPA • CSA Certified</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Expertise / Services (Dark Rounded Section) -->
+    <section id="services" class="dark-section services-section">
+      <div class="container">
+        <div class="section-header-split">
+          <h2 class="section-title light">My <span class="accent">Expertise</span></h2>
+          <p class="section-subtitle light">
+            Combining business analytics, full-stack engineering, and certified SOC security fundamentals
+            to build data-driven products and reliable operational systems.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <article class="glass-service-card">
+            <div class="service-card-head">
+              <h3>Data Analytics &amp; BI</h3>
+            </div>
+            <div class="service-card-preview">
+              <div class="mockup-stack">
+                <div class="mockup-layer back"></div>
+                <div class="mockup-layer mid"></div>
+                <div class="mockup-layer front">
+                  <div class="mock-bar-row">
+                    <span class="mock-pill orange">Power BI</span>
+                    <span class="mock-pill">SQL Server</span>
+                  </div>
+                  <div class="mock-chart">
+                    <span style="height: 44%"></span>
+                    <span style="height: 68%"></span>
+                    <span style="height: 55%"></span>
+                    <span style="height: 88%" class="active"></span>
+                    <span style="height: 74%"></span>
+                  </div>
+                  <p class="mock-caption">30% faster reporting • KPI Dashboards</p>
+                </div>
+              </div>
+              <a href="#projects" class="corner-circle-btn" aria-label="View Data Analytics projects">↗</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="glass-service-card">
+            <div class="service-card-head">
+              <h3>Full-Stack &amp; AI/NLP</h3>
+            </div>
+            <div class="service-card-preview">
+              <div class="mockup-stack">
+                <div class="mockup-layer back"></div>
+                <div class="mockup-layer mid"></div>
+                <div class="mockup-layer front">
+                  <div class="mock-bar-row">
+                    <span class="mock-pill orange">Django / Flask</span>
+                    <span class="mock-pill">React</span>
+                  </div>
+                  <div class="mock-code-lines">
+                    <span></span>
+                    <span class="short"></span>
+                    <span class="accent-line"></span>
+                    <span></span>
+                  </div>
+                  <p class="mock-caption">Python, NLP Sentiment, WebRTC &amp; REST APIs</p>
+                </div>
+              </div>
+              <a href="#projects" class="corner-circle-btn" aria-label="View Full-Stack projects">↗</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="glass-service-card">
+            <div class="service-card-head">
+              <h3>SOC &amp; Log Intelligence</h3>
+            </div>
+            <div class="service-card-preview">
+              <div class="mockup-stack">
+                <div class="mockup-layer back"></div>
+                <div class="mockup-layer mid"></div>
+                <div class="mockup-layer front">
+                  <div class="mock-bar-row">
+                    <span class="mock-pill orange">EC-Council CSA</span>
+                    <span class="mock-pill">SIEM</span>
+                  </div>
+                  <div class="mock-signal">
+                    <span class="dot ok"></span>
+                    <span class="dot warn"></span>
+                    <span class="dot ok"></span>
+                    <span class="signal-text">Z-Score Anomaly Detection</span>
+                  </div>
+                  <p class="mock-caption">Log Analysis • Incident Detection • Railway S&amp;T</p>
+                </div>
+              </div>
+              <a href="#projects" class="corner-circle-btn" aria-label="View Security & Log projects">↗</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="carousel-dots" aria-hidden="true">
+          <span class="dot-pill active"></span>
+          <span class="dot-circle"></span>
+          <span class="dot-circle"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience & Education Timeline -->
+    <section id="experience" class="experience-section">
+      <div class="container">
+        <h2 class="section-title center">My <span class="accent">Work Experience</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <h3>West Central Railway</h3>
+              <p class="timeline-meta">Office of the DRM (S&amp;T), Kota Division • June 2026 – July 2026</p>
+            </div>
+            <div class="timeline-center">
+              <span class="timeline-node orange"></span>
+            </div>
+            <div class="timeline-right">
+              <h4>Summer Vocational Trainee</h4>
+              <p>
+                Completed hands-on training across 4 railway operational systems: Data Logger/MIS, Auto Exchange, IVRS,
+                and Railnet. Studied maintenance procedures for signalling &amp; communication equipment; earned a “Very Good” rating.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <h3>Ribbon Industries</h3>
+              <p class="timeline-meta">Data Analytics (Remote) • June 2025 – July 2025</p>
+            </div>
+            <div class="timeline-center">
+              <span class="timeline-node dark"></span>
+            </div>
+            <div class="timeline-right">
+              <h4>Business Analyst Intern</h4>
+              <p>
+                Developed 5+ interactive Power BI dashboards to track organic traffic and keyword rankings, cutting manual
+                reporting time by 30%. Optimized SQL queries for 25% faster retrieval and contributed to a 20% rise in client engagement.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-row">
+            <div class="timeline-left">
+              <h3>SKIT, Jaipur</h3>
+              <p class="timeline-meta">B.Tech Computer Science • 2023 – 2027 (CGPA: 8.85 / 10)</p>
+            </div>
+            <div class="timeline-center">
+              <span class="timeline-node orange"></span>
+            </div>
+            <div class="timeline-right">
+              <h4>Computer Science Undergraduate</h4>
+              <p>
+                Building strong foundations in SQL, Python, C/C++, Brand Management, NLP, and Full-Stack Development.
+                Previously completed Class XII (86.2%) &amp; Class X (88.2%) at St Paul’s Sr Sec School, Kota.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Hire Me? (Soft Gray Rounded Section) -->
+    <section id="about" class="why-section">
+      <div class="container why-grid">
+        <div class="why-visual">
+          <div class="why-backdrop"></div>
+          <div class="why-card-portrait">
+            <div class="why-badge-top">SKIT Jaipur • CSE '27</div>
+            <div class="why-core-stack">
+              <span>SQL Server</span>
+              <span>Python</span>
+              <span>Power BI</span>
+              <span>Django</span>
+              <span>Flask</span>
+              <span>React</span>
+              <span>SIEM / CSA</span>
+            </div>
+            <div class="why-quote-mini">
+              “Bridging analytics, software engineering, and security operations.”
+            </div>
+          </div>
+        </div>
+
+        <div class="why-content">
+          <h2 class="section-title">Why <span class="accent">Hire me</span>?</h2>
+          <p class="why-desc">
+            I’m a Computer Science undergraduate with practical internship experience in Business &amp; Data Analytics,
+            hands-on exposure to Indian Railways S&amp;T infrastructure, and an EC-Council Certified SOC Analyst (CSA) credential.
+            Whether designing KPI dashboards, shipping database-free log intelligence platforms, or building rural ed-tech web apps,
+            I focus on measurable impact.
+          </p>
+
+          <div class="why-metrics">
+            <div class="metric-box">
+              <div class="metric-num">30%</div>
+              <div class="metric-text">Reporting Time &amp; Stock-Out Reduction</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-num">8.85/10</div>
+              <div class="metric-text">B.Tech CSE CGPA &amp; 5+ BI Dashboards</div>
+            </div>
+          </div>
+
+          <div class="why-actions">
+            <a href="#contact" class="btn-outline-pill">Hire me</a>
+            <a href="https://linkedin.com/in/ManishKumar" target="_blank" rel="noopener noreferrer" class="btn-text-link">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects / Portfolio -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="projects-header">
+          <h2 class="section-title">Let’s have a look at<br />my <span class="accent">Portfolio</span></h2>
+          <a href="https://github.com/Manishkumar724" target="_blank" rel="noopener noreferrer" class="btn-pill btn-orange">
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="filter-pills" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button class="filter-pill" data-filter="security" role="tab" aria-selected="false">Security &amp; Logs</button>
+          <button class="filter-pill" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+          <button class="filter-pill" data-filter="ai" role="tab" aria-selected="false">AI &amp; NLP</button>
+          <button class="filter-pill" data-filter="analytics" role="tab" aria-selected="false">Data &amp; Power BI</button>
+        </div>
+
+        <!-- 2x2 Project Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: NEXLOG (GitHub Repo 2) -->
+          <article class="project-card" data-category="security fullstack">
+            <div class="project-thumb theme-dark">
+              <div class="thumb-header">
+                <span class="thumb-badge">GitHub Repo</span>
+                <span class="thumb-stack">Python • Flask • Chart.js</span>
+              </div>
+              <div class="thumb-visual-nexlog">
+                <div class="nexlog-stat"><span>0 DB</span><small>In-Memory TTL</small></div>
+                <div class="nexlog-stat"><span>Z-Score</span><small>Anomaly Engine</small></div>
+                <div class="nexlog-stat"><span>PDF / CSV</span><small>ReportLab Export</small></div>
+              </div>
+              <div class="thumb-bottom">
+                <div>
+                  <h3>NEXLOG</h3>
+                  <p>File Discovery, Log Analysis &amp; Anomaly Detection</p>
+                </div>
+                <button class="project-arrow-btn" data-project="nexlog" aria-label="Open NEXLOG details">→</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Flask 3.1</span>
+                <span>ReDoS-Safe Regex</span>
+                <span>SHA-256 Dedup</span>
+                <span>Pytest</span>
+              </div>
+              <p class="project-summary">
+                Database-free enterprise log intelligence platform processing 12+ file formats in-memory with a thread-safe TTL session store, token-normalized error grouping, and explainable anomaly detection.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Manishkumar724/NEXLOG" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                <button class="link-btn" data-project="nexlog">Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: GyaanSetu / SKIT-CSE-2023-2027-39 (GitHub Repo 1) -->
+          <article class="project-card" data-category="fullstack ai">
+            <div class="project-thumb theme-warm">
+              <div class="thumb-header">
+                <span class="thumb-badge">GitHub Repo</span>
+                <span class="thumb-stack">React 19 • Node • MongoDB</span>
+              </div>
+              <div class="thumb-visual-gyaansetu">
+                <div class="gs-pill">2G/3G Low-Bandwidth Ready</div>
+                <div class="gs-grid">
+                  <span>Live WebRTC Video</span>
+                  <span>Gemini AI Tutor</span>
+                  <span>Role-Based Auth</span>
+                  <span>Attendance &amp; Grading</span>
+                </div>
+              </div>
+              <div class="thumb-bottom">
+                <div>
+                  <h3>GyaanSetu</h3>
+                  <p>Remote Classroom for Rural Colleges (Group 39)</p>
+                </div>
+                <button class="project-arrow-btn" data-project="gyaansetu" aria-label="Open GyaanSetu details">→</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>React 19 + Vite</span>
+                <span>Express 5</span>
+                <span>ZegoCloud</span>
+                <span>Gemini API</span>
+              </div>
+              <p class="project-summary">
+                Full-stack remote classroom engineered for low-bandwidth rural colleges with Student/Teacher/Admin portals, live video classes, assignment grading, and a multilingual Gemini AI study chatbot.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/kunalsaukhiya05/SKIT-CSE-2023-2027-39" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                <button class="link-btn" data-project="gyaansetu">Case Study</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: The Hope (Resume Project 1) -->
+          <article class="project-card" data-category="ai fullstack">
+            <div class="project-thumb theme-slate">
+              <div class="thumb-header">
+                <span class="thumb-badge">Nov 2026</span>
+                <span class="thumb-stack">Django MVT • NLP • PostgreSQL</span>
+              </div>
+              <div class="thumb-visual-hope">
+                <div class="hope-meter">
+                  <span>TextBlob + VADER</span>
+                  <strong>Dual-Engine Sentiment</strong>
+                </div>
+                <div class="hope-risks">
+                  <span class="risk low">Low</span>
+                  <span class="risk mod">Moderate</span>
+                  <span class="risk high">High Risk</span>
+                </div>
+              </div>
+              <div class="thumb-bottom">
+                <div>
+                  <h3>The Hope</h3>
+                  <p>AI-Assisted Mental Health Support System</p>
+                </div>
+                <button class="project-arrow-btn" data-project="hope" aria-label="Open The Hope details">→</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>Python &amp; Django</span>
+                <span>TextBlob &amp; VADER</span>
+                <span>Chart.js</span>
+                <span>Render + PostgreSQL</span>
+              </div>
+              <p class="project-summary">
+                Secure full-stack mental health platform with dual-engine NLP mood journal classification, rule-based risk prediction across Stress/Depression/Sleep scores, and Chart.js analytics.
+              </p>
+              <div class="project-links">
+                <button class="link-btn" data-project="hope">Read Architecture &amp; Impact ↗</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Pizza Shop Sales Dashboard (Resume Project 2) -->
+          <article class="project-card" data-category="analytics">
+            <div class="project-thumb theme-amber">
+              <div class="thumb-header">
+                <span class="thumb-badge">Aug 2025</span>
+                <span class="thumb-stack">SQL Server • Power BI</span>
+              </div>
+              <div class="thumb-visual-pizza">
+                <div class="pizza-kpi">
+                  <strong>-30%</strong>
+                  <span>Stock-Outs</span>
+                </div>
+                <div class="pizza-bars">
+                  <span style="width: 92%">Revenue &amp; Category Drill-Down</span>
+                  <span style="width: 78%">Order Frequency &amp; Size Mix</span>
+                </div>
+              </div>
+              <div class="thumb-bottom">
+                <div>
+                  <h3>Pizza Sales BI</h3>
+                  <p>End-to-End SQL &amp; Power BI Performance Suite</p>
+                </div>
+                <button class="project-arrow-btn" data-project="pizza" aria-label="Open Pizza Sales BI details">→</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span>SSMS / SQL</span>
+                <span>Power BI</span>
+                <span>Data Cleaning</span>
+                <span>KPI Modeling</span>
+              </div>
+              <p class="project-summary">
+                Cleaned raw CSV sales data in SQL Server Management Studio and built an interactive Power BI dashboard with region, category, date, and size slicers—reducing stock-outs by 30%.
+              </p>
+              <div class="project-links">
+                <button class="link-btn" data-project="pizza">Read Architecture &amp; Impact ↗</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements (Dark Rounded Section) -->
+    <section id="certifications" class="dark-section certs-section">
+      <div class="container">
+        <div class="certs-header">
+          <h2 class="section-title light center">
+            Certifications That<br /><span class="accent">Validate My Craft</span>
+          </h2>
+          <p class="section-subtitle light center">
+            Recognized credentials spanning Security Operations, Digital Marketing, Soft Skills, and Competitive Aptitude.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass-cert-card">
+            <div class="cert-top">
+              <div>
+                <h3>EC-Council Certified SOC Analyst (CSA)</h3>
+                <p class="cert-org">EC-Council • 2026</p>
+              </div>
+              <span class="cert-quote" aria-hidden="true">”</span>
+            </div>
+            <div class="cert-rating">★★★★★ <span>100% Govt. Scholarship</span></div>
+            <p class="cert-desc">
+              Earned through a 100% Rajasthan Government-funded scholarship; covers security operations, log analysis, incident detection, and SIEM-based threat monitoring.
+            </p>
+          </article>
+
+          <article class="glass-cert-card">
+            <div class="cert-top">
+              <div>
+                <h3>Social Media Marketing Certification</h3>
+                <p class="cert-org">HP LIFE • 2024</p>
+              </div>
+              <span class="cert-quote" aria-hidden="true">”</span>
+            </div>
+            <div class="cert-rating">★★★★★ <span>Brand &amp; Growth</span></div>
+            <p class="cert-desc">
+              Focused on platform-specific advertising, campaign creation, audience segmentation, and targeted ad strategy—supporting Brand Management initiatives.
+            </p>
+          </article>
+
+          <article class="glass-cert-card">
+            <div class="cert-top">
+              <div>
+                <h3>NPTEL Online Certification (Elite)</h3>
+                <p class="cert-org">IIT Kanpur • Feb–Apr 2024</p>
+              </div>
+              <span class="cert-quote" aria-hidden="true">”</span>
+            </div>
+            <div class="cert-rating">★★★★★ <span>65% Consolidated</span></div>
+            <p class="cert-desc">
+              Completed the 8-week IIT Kanpur course on “Enhancing Soft Skills and Personality” with an Elite certification for professional communication.
+            </p>
+          </article>
+
+          <article class="glass-cert-card">
+            <div class="cert-top">
+              <div>
+                <h3>“Bell the CAT” — 3rd Position</h3>
+                <p class="cert-org">PRAVAH’25 • Certificate of Appreciation</p>
+              </div>
+              <span class="cert-quote" aria-hidden="true">”</span>
+            </div>
+            <div class="cert-rating">★★★★★ <span>Top 3 Finisher</span></div>
+            <p class="cert-desc">
+              Awarded Certificate of Appreciation for securing 3rd position in the competitive “Bell the CAT” mock aptitude event at PRAVAH’25.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tilted Orange/White Skills Marquee Ticker -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="ticker-strip">
+        <div class="ticker-track">
+          <span>SQL Server</span><i>✦</i>
+          <span>Python</span><i>✦</i>
+          <span>Power BI</span><i>✦</i>
+          <span>Django MVT</span><i>✦</i>
+          <span>Flask</span><i>✦</i>
+          <span>React 19</span><i>✦</i>
+          <span>NLP Sentiment</span><i>✦</i>
+          <span>SIEM &amp; SOC</span><i>✦</i>
+          <span>Chart.js</span><i>✦</i>
+          <span>PostgreSQL</span><i>✦</i>
+          <span>SQL Server</span><i>✦</i>
+          <span>Python</span><i>✦</i>
+          <span>Power BI</span><i>✦</i>
+          <span>Django MVT</span><i>✦</i>
+          <span>Flask</span><i>✦</i>
+          <span>React 19</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills Matrix (3-Column Clean Grid) -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="projects-header">
+          <h2 class="section-title">Technical <span class="accent">Toolkit</span></h2>
+          <a href="#contact" class="btn-pill btn-orange">Get in Touch ↗</a>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-visual">
+              <span class="skill-pill">Programming &amp; Querying</span>
+              <div class="skill-tags-wrap">
+                <span>SQL (SSMS)</span>
+                <span>Python</span>
+                <span>C</span>
+                <span>C++</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+            <div class="skill-card-meta">
+              <span class="meta-dot"></span> Core Languages &amp; Data Querying
+            </div>
+            <h3>Querying, Scripting &amp; Algorithms</h3>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-visual">
+              <span class="skill-pill">Frameworks &amp; BI Tools</span>
+              <div class="skill-tags-wrap">
+                <span>Power BI</span>
+                <span>Django (MVT)</span>
+                <span>Flask</span>
+                <span>React 19</span>
+                <span>TextBlob</span>
+                <span>Chart.js</span>
+                <span>Excel</span>
+              </div>
+            </div>
+            <div class="skill-card-meta">
+              <span class="meta-dot"></span> Dashboards &amp; Web Engineering
+            </div>
+            <h3>BI Visualization &amp; Full-Stack Apps</h3>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-visual">
+              <span class="skill-pill">Analytics &amp; Security</span>
+              <div class="skill-tags-wrap">
+                <span>KPI Analysis</span>
+                <span>Data Cleaning</span>
+                <span>NLP Sentiment</span>
+                <span>Log Analysis</span>
+                <span>SIEM Monitoring</span>
+                <span>Incident Detection</span>
+              </div>
+            </div>
+            <div class="skill-card-meta">
+              <span class="meta-dot"></span> Insights &amp; Cyber Operations
+            </div>
+            <h3>Analytical Rigor &amp; SOC Defense</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Idea / Contact CTA -->
+    <section id="contact" class="cta-section">
+      <div class="container cta-inner">
+        <h2 class="section-title center">
+          Have an Awesome Project<br />or Role? <span class="accent">Let’s Discuss</span>
+        </h2>
+
+        <form class="email-pill-form" id="contactForm">
+          <span class="mail-icon-circle" aria-hidden="true">✉</span>
+          <input
+            type="email"
+            id="contactEmail"
+            placeholder="Enter Email Address"
+            required
+            aria-label="Your email address"
+          />
+          <button type="submit" class="btn-pill btn-orange">Send</button>
+        </form>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+
+        <div class="trust-badges">
+          <span>★ 8.85 / 10 B.Tech CGPA</span>
+          <span>✦ EC-Council Certified SOC Analyst</span>
+          <span>✓ 4+ Analytics &amp; Full-Stack Projects</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Rounded Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <h2>Let’s Connect there</h2>
+        <a href="mailto:rekhamanish10@gmail.com" class="btn-pill btn-orange">Hire me ↗</a>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="nav-brand footer-brand">
+            <span class="brand-badge">MK</span>
+            <span class="brand-name">MANISH KUMAR</span>
+          </div>
+          <p class="footer-bio">
+            B.Tech CSE undergraduate at SKIT Jaipur specializing in Data Analytics, SQL/Power BI, Python Full-Stack Development, and SOC Security Operations.
+          </p>
+          <div class="social-row">
+            <a href="https://github.com/Manishkumar724" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+            <a href="https://linkedin.com/in/ManishKumar" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="mailto:rekhamanish10@gmail.com" aria-label="Email">✉</a>
+            <a href="tel:+918290362732" aria-label="Phone">☎</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Expertise</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+918290362732">+91-8290362732</a></li>
+            <li><a href="mailto:rekhamanish10@gmail.com">rekhamanish10@gmail.com</a></li>
+            <li><a href="https://linkedin.com/in/ManishKumar" target="_blank" rel="noopener noreferrer">linkedin.com/in/ManishKumar</a></li>
+            <li><span>Jaipur &amp; Kota, Rajasthan</span></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Note</h4>
+          <p class="footer-note-text">Drop your email to receive my latest resume &amp; project updates.</p>
+          <form class="footer-mini-form" id="footerForm">
+            <input type="email" id="footerEmail" placeholder="Email Address" required aria-label="Email for updates" />
+            <button type="submit" aria-label="Submit email">➤</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <p>Copyright © 2026 Manish Kumar. All Rights Reserved.</p>
+        <p>Data Analytics • Full-Stack • SOC Security</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="modal-badge" id="modalBadge"></span>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <ul class="modal-bullets" id="modalBullets"></ul>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
