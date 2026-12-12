@@ -51,6 +51,21 @@ const PROJECT_DETAILS = {
       'Identified top-selling products; actionable insights supported better inventory planning and reduced stock-outs by 30%.'
     ],
     githubUrl: null
+  },
+  'retail-pricing': {
+    badge: 'Live App & GitHub • Data & Business Analytics',
+    title: 'Retail Pricing Intelligence — Product Pricing & Profitability Analysis',
+    subtitle: 'Interactive 5-Page Streamlit BI Suite, SQLite Analytics & Rule-Based Price Estimator',
+    tags: ['Python', 'Pandas', 'Plotly', 'SQLite', 'Streamlit', 'OpenPyXL', 'Pytest'],
+    bullets: [
+      'Cleaned and validated 75,000 UK Online Retail transaction records (74,687 valid merchandise rows) into a 3,469-SKU product master using revenue-weighted average selling prices in GBP (£).',
+      'Built reproducible category-specific simulated product costs, 3-competitor benchmarks, and discount scenarios with transparent disclaimers.',
+      'Designed a 4-table SQLite schema (Products, Product Pricing, Product Sales, Competitor Pricing) with 12 analytical SQL queries.',
+      'Engineered a transparent rule-based Price Estimator supporting Conservative (20%), Balanced (30%), and Premium (40%) margin scenarios plus competitor positioning labels.',
+      'Deployed a 5-page interactive Streamlit dashboard with global filters, conditional formatting, CSV/Excel exports, and 15/15 passing pytest unit tests.'
+    ],
+    githubUrl: 'https://github.com/Manishkumar724/Retail-Pricing-Intelligence',
+    liveUrl: 'https://retail-pricing-intelligence.streamlit.app/'
   }
 };
 
@@ -127,12 +142,21 @@ function openProjectModal(key) {
   modalBullets.innerHTML = data.bullets.map((item) => `<li>${item}</li>`).join('');
 
   modalActions.innerHTML = '';
+  if (data.liveUrl) {
+    const liveLink = document.createElement('a');
+    liveLink.href = data.liveUrl;
+    liveLink.target = '_blank';
+    liveLink.rel = 'noopener noreferrer';
+    liveLink.className = 'btn-pill btn-orange';
+    liveLink.textContent = 'Open Live App ↗';
+    modalActions.appendChild(liveLink);
+  }
   if (data.githubUrl) {
     const ghLink = document.createElement('a');
     ghLink.href = data.githubUrl;
     ghLink.target = '_blank';
     ghLink.rel = 'noopener noreferrer';
-    ghLink.className = 'btn-pill btn-orange';
+    ghLink.className = data.liveUrl ? 'btn-outline-pill' : 'btn-pill btn-orange';
     ghLink.textContent = 'View Repository ↗';
     modalActions.appendChild(ghLink);
   }
