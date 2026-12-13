@@ -52,7 +52,7 @@ const PROJECT_DETAILS = {
     ],
     githubUrl: null
   },
-  pricing: {
+  'retail-pricing': {
     badge: 'Live App & GitHub • Data & Business Analytics',
     title: 'Retail Pricing Intelligence — Product Pricing & Profitability Analysis',
     subtitle: 'Interactive 5-Page Streamlit BI Suite, SQLite Analytics & Rule-Based Price Estimator',
