@@ -278,13 +278,22 @@ button {
 .hero-avatar-card {
   position: relative;
   z-index: 1;
-  width: 310px;
-  margin-bottom: -8px;
+  width: 280px;
+  height: 310px;
+  margin-bottom: -14px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
 }
 
-.hero-avatar-svg {
-  width: 100%;
-  height: auto;
+.hero-photo {
+  width: 264px;
+  height: 296px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 140px 140px 28px 28px;
+  border: 5px solid #ffffff;
+  box-shadow: 0 22px 44px rgba(23, 23, 23, 0.18);
   display: block;
 }
 
@@ -1362,6 +1371,167 @@ button {
   font-size: 1.3rem;
 }
 
+/* Resume Section */
+.resume-section {
+  background: var(--bg-soft);
+  border-radius: var(--radius-section);
+  padding: 78px 0;
+}
+
+.resume-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.resume-sheet {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 30px;
+  padding: 36px;
+  box-shadow: 0 18px 44px rgba(16, 24, 40, 0.06);
+}
+
+.resume-sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-light);
+  margin-bottom: 28px;
+}
+
+.resume-sheet-header h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.resume-sheet-header p {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.resume-contact-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.resume-contact-chips a {
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: var(--bg-soft);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.resume-contact-chips a:hover {
+  background: var(--orange);
+  color: #ffffff;
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.resume-col {
+  display: grid;
+  gap: 24px;
+  align-content: start;
+}
+
+.resume-block h4 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--orange);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.resume-block p {
+  margin: 0;
+  color: var(--text-body);
+  font-size: 0.94rem;
+}
+
+.resume-item {
+  margin-bottom: 14px;
+}
+
+.resume-item:last-child {
+  margin-bottom: 0;
+}
+
+.resume-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.resume-item-head strong {
+  font-size: 0.98rem;
+  color: var(--text-dark);
+}
+
+.resume-item-head span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.resume-list {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  color: var(--text-body);
+  font-size: 0.92rem;
+}
+
+@media print {
+  .navbar-wrap,
+  .hero-section,
+  .services-section,
+  .experience-section,
+  .why-section,
+  .projects-section,
+  .certs-section,
+  .ticker-band,
+  .skills-section,
+  .cta-section,
+  .site-footer,
+  .resume-actions-row {
+    display: none !important;
+  }
+
+  .resume-section {
+    background: #ffffff;
+    padding: 0;
+  }
+
+  .resume-sheet {
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+}
+
 /* Contact CTA */
 .cta-section {
   padding: 64px 0 84px;
@@ -1669,6 +1839,7 @@ button {
   .certs-grid,
   .skills-grid,
   .why-grid,
+  .resume-grid,
   .footer-grid {
     grid-template-columns: 1fr;
   }

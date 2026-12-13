@@ -52,7 +52,7 @@ const PROJECT_DETAILS = {
     ],
     githubUrl: null
   },
-  'retail-pricing': {
+  pricing: {
     badge: 'Live App & GitHub • Data & Business Analytics',
     title: 'Retail Pricing Intelligence — Product Pricing & Profitability Analysis',
     subtitle: 'Interactive 5-Page Streamlit BI Suite, SQLite Analytics & Rule-Based Price Estimator',
@@ -229,5 +229,13 @@ if (footerForm && footerEmail) {
     if (formFeedback) {
       formFeedback.textContent = `Subscribed ${email} for Manish's resume & project updates.`;
     }
+  });
+}
+
+// Print / Save Resume PDF
+const printResumeBtn = document.getElementById('printResumeBtn');
+if (printResumeBtn) {
+  printResumeBtn.addEventListener('click', () => {
+    window.print();
   });
 }
